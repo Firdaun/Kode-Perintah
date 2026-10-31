@@ -4,6 +4,7 @@ buat akun di git lokal           : git config --local user.name "..."
 perintah cek koneksi             : "ssh -T git@github.com" / -utama / -kedua
 cek ada/tidak ssh                : "ls ~/.ssh"
 Buat ssh                         : ssh-keygen -t ed25519 -C "fahrulmuhammad764@gmail.com" -f ~/.ssh/id_ed25519_utama
+melihat isi file ssh             : cat ~/.ssh/id_ed25519_utama
 mode config                      : nano ~/.ssh/config
 list config local                : git config --list --local
 alias tree working               : git config --global alias.graph "log --all --decorate --oneline --graph --color --pretty=format:'%C(auto)%h %d %s %C(blue)%an %C(black)%C(bold)%cr'"
