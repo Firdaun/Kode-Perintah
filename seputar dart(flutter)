@@ -27,3 +27,9 @@ WidgetsBinding.instance.addPostFrameCallback((_) {
     debugPrint('Height: ${size.height}');
   }
 });
+
+
+/// formatter Dart Di Android Studio ///
+formatter:
+  page_width: 80
+  trailing_commas: preserve
