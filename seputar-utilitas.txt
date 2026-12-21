@@ -3,10 +3,10 @@
 // ===== Untuk membuat folder sekaligus ===== //
 mkdir -p src/{controllers,middleware,routes,services,sockets}
 
-// ===== Mendownload app MS Store tanpa MS Store ===== //
+// ===== Mendownload app MC Store tanpa MC Store ===== //
 perintah pertama                 : Invoke-WebRequest "URL" -OutFile "C:\Users\Fahrul10\Downloads\Programs\NAMA_APLIKASI.appx"
-perintah kedua                   : Add-AppxPackage .\NAMA_APLIKASI.appx
-melihat semua aplikasi           : Get-AppxPackage -Alluser | Select Name, PackageFullName
+perintah kedua                   : Add-AppxPackage C:\Users\Fahrul10\Downloads\Programs\NAMA_APLIKASI.appx
+melihat semua aplikasi           : "Get-AppxPackage -Alluser | Select Name, PackageFullName" atau "Get-AppxPackage | Format-List Name, PackageFullName" atau "Get-AppxPackage | Format-List *"
 hapus Aplikasi lewat powershell  : Remove-AppxPackage -Package "NAMA_APLIKASI"
 
 // ===== Mengecek IP di windows ===== //
