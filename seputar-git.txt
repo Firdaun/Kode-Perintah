@@ -5,6 +5,7 @@ buat akun di git global          : git config --global user.name "..."
 perintah cek koneksi             : "ssh -T git@github.com" / -utama / -kedua
 cek ada/tidak ssh                : "ls ~/.ssh"
 Buat ssh                         : ssh-keygen -t ed25519 -C "fahrulmuhammad764@gmail.com" -f ~/.ssh/id_ed25519_utama
+Buat ssh di CMD                  : (if not exist "%USERPROFILE%\.ssh" (mkdir "%USERPROFILE%\.ssh" || cmd /c exit 1)) && ssh-keygen -t ed25519 -C "work" -f "%USERPROFILE%\.ssh\id_ed25519_work"
 melihat isi file ssh             : cat ~/.ssh/id_ed25519_utama
 mode config                      : nano ~/.ssh/config
 list config local                : git config --list --local
