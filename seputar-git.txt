@@ -26,6 +26,7 @@ Host github.com-utama
 HostName github.com
 User git
 IdentityFile ~/.ssh/id_ed25519_utama
+IdentitiesOnly yes
 ----------------------------------------
 
 password ssh utama               : 5394
