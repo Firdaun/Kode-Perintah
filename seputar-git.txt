@@ -1,6 +1,7 @@
 // ===== Seputar Git & SSH ===== //
 
 buat akun di git lokal           : git config --local user.name "..."
+buat akun di git global          : git config --global user.name "..."
 perintah cek koneksi             : "ssh -T git@github.com" / -utama / -kedua
 cek ada/tidak ssh                : "ls ~/.ssh"
 Buat ssh                         : ssh-keygen -t ed25519 -C "fahrulmuhammad764@gmail.com" -f ~/.ssh/id_ed25519_utama
