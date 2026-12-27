@@ -11,3 +11,6 @@ hapus Aplikasi lewat powershell  : Remove-AppxPackage -Package "NAMA_APLIKASI"
 
 // ===== Mengecek IP di windows ===== //
 perintah                         : ipconfig
+
+// ===== Membuka Antigravity IDE di windows ===== //
+perintah                         : antigravity-ide .
