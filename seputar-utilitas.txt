@@ -19,6 +19,6 @@ perintah                         : antigravity-ide .
 mencari id package               : winget search [nama package] --source winget
 mencari id package pake -- name  : winget search --name [nama package] --source winget
 informasi aplikasi               : winget show --id [nama package] --exact --source winget
-path penyimpanan sementara       : C:\Users\[nama user]\AppData\Local\Temp\WinGet
+path penyimpanan sementara       : C:\Users\[nama user]\AppData\Local\Temp\WinGet atau %TEMP%\WinGet
 prnth default                    : winget install --id [nama package] --exact --source winget
 prnth tanpa langsung memasangnya : winget download --id [nama package] --exact --source winget
