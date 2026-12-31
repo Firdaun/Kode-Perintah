@@ -7,7 +7,7 @@ mkdir -p src/{controllers,middleware,routes,services,sockets}
 perintah pertama                 : Invoke-WebRequest "URL" -OutFile "C:\Users\Fahrul10\Downloads\Programs\NAMA_APLIKASI.appx"
 perintah kedua                   : Add-AppxPackage C:\Users\Fahrul10\Downloads\Programs\NAMA_APLIKASI.appx
 melihat semua aplikasi           : "Get-AppxPackage -Alluser | Select Name, PackageFullName" atau "Get-AppxPackage | Format-List Name, PackageFullName" atau "Get-AppxPackage | Format-List *"
-hapus Aplikasi lewat powershell  : Remove-AppxPackage -Package "NAMA_APLIKASI"
+hapus Aplikasi lewat powershell  : Remove-AppxPackage -Package "[PackageFullName]"
 
 // ===== Mengecek IP di windows ===== //
 perintah                         : ipconfig
